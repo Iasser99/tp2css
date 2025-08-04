@@ -1,0 +1,22 @@
+a:link {
+    color: #006400; 
+    font-weight: bold;
+    text-decoration: none;
+}
+a:visited {
+    color: red;
+    font-weight: bold;
+    text-decoration: none;
+}
+a:hover {
+    color: red;
+    font-weight: bold;
+    font-style: italic;
+    text-decoration: underline;
+}
+a:active {
+    color: blue;
+    font-weight: bold;
+    font-size: 2em;
+    text-decoration: underline;
+}
